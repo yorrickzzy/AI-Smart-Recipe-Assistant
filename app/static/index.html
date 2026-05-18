@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 智能食谱助手</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <div class="panel input-panel">
+          <h1>AI 智能食谱助手</h1>
+          <label class="upload-zone">
+            <input id="imageInput" type="file" accept="image/*" />
+            <span>选择食材图片</span>
+          </label>
+          <img id="preview" class="preview" alt="" />
+          <textarea id="ingredients" placeholder="也可以直接输入食材，例如：鸡蛋、西红柿、青菜"></textarea>
+          <div class="actions">
+            <button id="submitBtn">生成食谱建议</button>
+            <button id="newChatBtn" type="button">新会话</button>
+          </div>
+          <p id="status" class="status"></p>
+        </div>
+
+        <div class="panel result-panel">
+          <h2>推荐结果</h2>
+          <pre id="result">上传图片或输入食材后，结果会显示在这里。</pre>
+        </div>
+      </section>
+    </main>
+    <script src="/main.js?v=3"></script>
+  </body>
+</html>

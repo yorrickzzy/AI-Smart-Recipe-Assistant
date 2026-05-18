@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-tavily
+python-dotenv
+fastapi
+uvicorn[standard]
+alibabacloud-oss-v2
